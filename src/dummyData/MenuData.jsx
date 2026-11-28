@@ -25,6 +25,7 @@ export const menuData = [
     url: '/journal'
   },
 ]
+
 export const categoryData = [
   {
     id: 1,
