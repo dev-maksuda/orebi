@@ -4,8 +4,12 @@ import Image from '../ui/image'
 import logo from '../../assets/image/logo.png'
 import { Link, useLocation } from 'react-router-dom'
 import { menuData } from '../../dummyData/MenuData'
+import { HiBars3CenterLeft } from "react-icons/hi2";
+import { FaUser, FaCaretDown, FaShoppingCart } from "react-icons/fa";
+import Input from '../ui/Input'
 
 const Navbar = () => {
+  const [searchValue, setSearchValue] = useState("")
     const pathname = useLocation()
 
     return (
@@ -26,7 +30,29 @@ const Navbar = () => {
                     </ul>
                 </div>
             </Container>
-        </header>
+                  <div className='bg-footerbg py-6.25'>
+        <Container>
+          <div className='grid grid-cols-[auto_600px_auto] justify-between items-center'>
+            <div className='flex gap-2 items-center'>
+              <HiBars3CenterLeft />
+              <span>Shop by Category</span>
+            </div>
+            <div className='max-w-150 bg-white h-12.5'></div>
+              <Input type="search" placeholder="Search Product" value={search} onChange={(e) => setSearch(e.target.value)} />
+
+            <div className='flex gap-10 items-center'>
+              <div className='flex items-center gap-2'>
+                <FaUser />
+                <FaCaretDown />
+              </div>
+              <FaShoppingCart />
+            </div>
+          </div>
+        </Container>
+      </div>
+
+    </header>
+
     )
 }
 
