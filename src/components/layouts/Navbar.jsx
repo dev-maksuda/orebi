@@ -1,4 +1,4 @@
-import React from 'react'
+import React,{useState} from 'react'
 import Container from '../common/Container'
 import Image from '../ui/image'
 import logo from '../../assets/image/logo.png'
@@ -37,8 +37,9 @@ const Navbar = () => {
               <HiBars3CenterLeft />
               <span>Shop by Category</span>
             </div>
-            <div className='max-w-150 bg-white h-12.5'></div>
-              <Input type="search" placeholder="Search Product" value={search} onChange={(e) => setSearch(e.target.value)} />
+                        <div className='max-w-150 bg-white h-12.5'>
+              <Input className="pl-5.25 py-4 w-full" type="search" placeholder="Search Product" value={searchValue} onChange={(e) => setSearchValue(e.target.value)} />
+            </div>
 
             <div className='flex gap-10 items-center'>
               <div className='flex items-center gap-2'>
