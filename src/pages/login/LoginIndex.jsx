@@ -1,12 +1,25 @@
 import React from 'react'
 import Container from '../../components/common/Container'
 import BreadCrumb from '../../components/common/BreadCrumb'
+import Peragraph from '../../components/ui/Paragraph'
+import { Line } from '../../components/common/Line'
+import SectionHeading from '../../components/common/SectionHeading'
+import Input from '../../components/ui/Input'
 
 const LoginIndex = () => {
   return (
-    <section>
+    <section className='pt-[124px] pb-[140px]'>
         <Container>
-            <BreadCrumb label="login" url="/login" />
+            <BreadCrumb label="login" rootUrl="/" rootLabel="Home" />
+            <Peragraph className='mt-[127px] max-w-[644px]' text="Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the." />
+            <Line className="mt-[62px] mb-[57px]" />
+            <SectionHeading text="Returning Customer" />
+            <div className='max-w-[1055px] gap-10 grid grid-cols-2'>
+                <div className='flex flex-col'>
+                    <label>Email Address</label>
+                    <Input className="" placeholder="company@domain.com" name="email" type="email" />
+                </div>
+            </div>
         </Container>
     </section>
   )
