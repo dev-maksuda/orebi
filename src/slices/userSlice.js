@@ -8,7 +8,7 @@ const initialState = {
   name: 'mina',
   class: '11',
   address: 'uttara',
-  id: 'sgrdabsababbba'
+  id: 'mina11'
 }
 
 localStorage.setItem("userData", JSON.stringify(initialState))
