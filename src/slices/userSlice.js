@@ -24,5 +24,4 @@ export const userSlice = createSlice({
 })
 
 export const { userData } = userSlice.actions
-
 export default userSlice.reducer
