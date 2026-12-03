@@ -3,6 +3,8 @@ import BreadCrumb from "../../components/common/BreadCrumb";
 import SectionHeading from "../../components/common/SectionHeading";
 import Input from "../../components/ui/Input";
 import PrimaryButton from "../../components/ui/PrimaryButton";
+import mapbg from "../../assets/image/Map.jpg"
+import Image from "../../components/ui/image"
 
 const ContactIndex = () => {
   return (
