@@ -5,6 +5,13 @@ import Input from "../../components/ui/Input";
 import PrimaryButton from "../../components/ui/PrimaryButton";
 import mapbg from "../../assets/image/Map.jpg"
 import Image from "../../components/ui/image"
+import {
+    Accordion,
+    AccordionItem,
+    AccordionItemButton,
+    AccordionItemHeading,
+    AccordionItemPanel,
+} from 'react-accessible-accordion';
 
 const data = [
   {
@@ -66,9 +73,22 @@ const ContactIndex = () => {
           </div>
           <PrimaryButton type="submit" text="Post" className="mt-7.5" />
         </form>
-        <div className="mt-35">
-         
+               <div className="h-[572px] w-full mt-35 relative">
+          <Image src={mapbg} alt="img" className="w-full h-full object-cover" />
+          <div className="w-[450px] bg-white absolute top-1/2 -translate-y-1/2 left-20">
+            <Accordion>
+              {items.map((item) => (
+                <AccordionItem key={item.uuid}>
+                  <AccordionItemHeading>
+                    <AccordionItemButton>{item.heading}</AccordionItemButton>
+                  </AccordionItemHeading>
+                  <AccordionItemPanel>{item.content}</AccordionItemPanel>
+                </AccordionItem>
+              ))}
+            </Accordion>
+          </div>
         </div>
+
       </Container>
     </section>
   );
