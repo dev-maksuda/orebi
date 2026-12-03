@@ -6,6 +6,25 @@ import PrimaryButton from "../../components/ui/PrimaryButton";
 import mapbg from "../../assets/image/Map.jpg"
 import Image from "../../components/ui/image"
 
+const data = [
+  {
+    id: 1,
+    title: "Germany Office",
+    list: ["575 Crescent Ave. Quakertown, PA 18951", "+432 533 12 523", "info@domain.com", "Mon - Fri: 9am - 6pm"]
+  },
+  {
+    id: 2,
+    title: "Slovakia Office",
+    list: ["575 Crescent Ave. Quakertown, PA 18951", "+432 533 12 523", "info@domain.com", "Mon - Fri: 9am - 6pm"]
+  },
+  {
+    id: 3,
+    title: "Lithuania Office",
+    list: ["575 Crescent Ave. Quakertown, PA 18951", "+432 533 12 523", "info@domain.com", "Mon - Fri: 9am - 6pm"]
+  },
+]
+
+
 const ContactIndex = () => {
   return (
     <section className="pt-31 pb-35">
