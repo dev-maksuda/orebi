@@ -10,7 +10,7 @@ import ShopIndex from "./pages/shop/ShopIndex";
 import SignUpIndex from "./pages/signup/SignUpIndex";
 import RootLayouts from "./components/layouts/RootLayouts";
 import CustomError from "./components/common/CustomError";
-import MyAccountLayouts from "./layouts/MyAccountLayouts";
+import MyAccountLayouts from "./components/layouts/MyAccountLayouts";
 
 
 
