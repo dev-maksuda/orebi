@@ -10,6 +10,8 @@ import ShopIndex from "./pages/shop/ShopIndex";
 import SignUpIndex from "./pages/signup/SignUpIndex";
 import RootLayouts from "./components/layouts/RootLayouts";
 import CustomError from "./components/common/CustomError";
+import MyAccountLayouts from "./layouts/MyAccountLayouts";
+
 
 
 const router = createBrowserRouter(
@@ -26,6 +28,8 @@ const router = createBrowserRouter(
         <Route path="/shop" element={<ShopIndex />} />
         <Route path="/signup" element={<SignUpIndex />} />
         <Route path="*" element={<CustomError />} />
+        <Route path="my-account" element={<MyAccountLayouts />} />
+
       </Route>
 
     </>
