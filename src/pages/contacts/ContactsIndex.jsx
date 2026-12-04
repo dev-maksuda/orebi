@@ -1,3 +1,4 @@
+import { useState } from "react";
 import Container from "../../components/common/Container";
 import BreadCrumb from "../../components/common/BreadCrumb";
 import SectionHeading from "../../components/common/SectionHeading";
@@ -5,6 +6,7 @@ import Input from "../../components/ui/Input";
 import PrimaryButton from "../../components/ui/PrimaryButton";
 import mapbg from "../../assets/image/Map.jpg";
 import Image from "../../components/ui/image";
+import { FaPlus, FaMinus } from "react-icons/fa";
 import {
   Accordion,
   AccordionItem,
@@ -47,7 +49,7 @@ const data = [
 ];
 
 const ContactIndex = () => {
-  const [activeItem, setActiveItem] = useState()
+  const [activeItem, setActiveItem] = useState();
 
   return (
     <section className="pt-31 pb-35">
@@ -90,15 +92,21 @@ const ContactIndex = () => {
               {data.map((item) => (
                 <AccordionItem
                   key={item.id}
-                  className="px-5 py-7.5 border-b border-[#D8D8D8] last:border-b-0"
+                  className="border-b border-[#D8D8D8] last:border-b-0"
                 >
-                  <AccordionItemHeading>
-                    <AccordionItemButton className="text-base text-black1 font-bold">
+                  <AccordionItemHeading
+                    onClick={() =>
+                      setActiveItem(activeItem === item.id ? null : item.id)
+                    }
+                    className="cursor-pointer px-5 py-7.5"
+                  >
+                    <AccordionItemButton className="text-base text-black1 font-bold flex justify-between items-center">
                       {item.title}
+                      {activeItem == item.id ? <FaMinus /> : <FaPlus />}
                     </AccordionItemButton>
                   </AccordionItemHeading>
-                  <AccordionItemPanel>
-                    <ul className="grid grid-cols-1 gap-y-2.5 mt-5">
+                  <AccordionItemPanel className="px-5 pb-7.5">
+                    <ul className="grid grid-cols-1 gap-y-2.5">
                       {item?.list.map((listItem, listIndex) => (
                         <li
                           key={listIndex}
