@@ -28,7 +28,12 @@ const router = createBrowserRouter(
         <Route path="/shop" element={<ShopIndex />} />
         <Route path="/signup" element={<SignUpIndex />} />
         <Route path="*" element={<CustomError />} />
-        <Route path="my-account" element={<MyAccountLayouts />} />
+         <Route element={<MyAccountLayouts/>} >
+        <Route path="/dashboard" element={"aita dashboard"} />
+        <Route path="/others" element={"aita others"} />
+        <Route path="/downloads" element={"aita downloads"} />
+        <Route path="/address" element={"aita address"} />
+        <Route path="/account-details" element={"aita account details"} />
 
       </Route>
 
