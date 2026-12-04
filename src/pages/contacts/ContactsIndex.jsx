@@ -105,8 +105,8 @@ const ContactIndex = () => {
                       {activeItem == item.id ? <FaMinus /> : <FaPlus />}
                     </AccordionItemButton>
                   </AccordionItemHeading>
-                  <AccordionItemPanel className="px-5 pb-7.5">
-                    <ul className="grid grid-cols-1 gap-y-2.5">
+                  <AccordionItemPanel>
+                    <ul className="grid grid-cols-1 gap-y-2.5 px-5 pb-7.5">
                       {item?.list.map((listItem, listIndex) => (
                         <li
                           key={listIndex}
