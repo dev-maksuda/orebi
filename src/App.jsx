@@ -12,12 +12,10 @@ import RootLayouts from "./components/layouts/RootLayouts";
 import CustomError from "./components/common/CustomError";
 import MyAccountLayouts from "./components/layouts/MyAccountLayouts";
 
-
-
 const router = createBrowserRouter(
   createRoutesFromElements(
     <>
-        <Route element={<RootLayouts />}>
+      <Route element={<RootLayouts />}>
         <Route index element={<HomeIndex />} />
         <Route path="/about" element={<AboutIndex />} />
         <Route path="/account" element={<AccountIndex />} />
@@ -28,23 +26,21 @@ const router = createBrowserRouter(
         <Route path="/shop" element={<ShopIndex />} />
         <Route path="/signup" element={<SignUpIndex />} />
         <Route path="*" element={<CustomError />} />
-         <Route element={<MyAccountLayouts/>} >
-        <Route path="/dashboard" element={"aita dashboard"} />
-        <Route path="/others" element={"aita others"} />
-        <Route path="/downloads" element={"aita downloads"} />
-        <Route path="/address" element={"aita address"} />
-        <Route path="/account-details" element={"aita account details"} />
 
+        <Route element={<MyAccountLayouts />}>
+          <Route path="/dashboard" element={"aita dashboard"} />
+          <Route path="/others" element={"aita others"} />
+          <Route path="/downloads" element={"aita downloads"} />
+          <Route path="/address" element={"aita address"} />
+          <Route path="/account-details" element={"aita account details"} />
+        </Route>
       </Route>
-
     </>
   )
 );
 
 function App() {
-  return (
-    <RouterProvider router={router} />
-  );
+  return <RouterProvider router={router} />;
 }
 
 export default App;
