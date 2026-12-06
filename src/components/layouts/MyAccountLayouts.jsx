@@ -25,7 +25,7 @@ const data = [
     url: "/address",
   },
   {
-    id: 3,
+    id: 5,
     label: "Account Details",
     url: "/account-details",
   },
