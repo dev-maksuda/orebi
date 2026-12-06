@@ -1,6 +1,6 @@
 import React from "react";
 import Container from "../common/Container";
-import { Link, Outlet, useLocation } from "react-router";
+import { Link, Outlet, useLocation } from "react-router-dom";
 import BreadCrumb from "../common/BreadCrumb";
 
 const data = [
