@@ -16,10 +16,10 @@ const HomeIndex = () => {
   const dispatch = useDispatch()
 
   return (
+    <>
     <div className='py-20'>
       <Container>
         <div className="">
-          Name: {user.name} <br />
           Class: {user.class} <br />
           Address: {user.address} <br />
           Id: {user.id} <br />
@@ -30,6 +30,7 @@ const HomeIndex = () => {
         <Testing value={show} changeState={setShow} />
       </Container>
     </div>
+    </>
   )
 }
 
