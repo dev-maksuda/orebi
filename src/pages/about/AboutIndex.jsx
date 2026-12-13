@@ -38,9 +38,9 @@ const AboutIndex = () => {
               alt="Our Brands"
               className="w-full h-full object-cover"
             />
-            <Link
+             <Link
               to="/shop"
-              className="w-70.25 py-7 bg-black1 text-white text-base font-bold text-center absolute bottom-15.5 left-1/2 -translate-x-1/2 hover:bg-black transition-all duration-300"
+              className="w-70.25 py-7 bg-black1 text-white text-base font-bold text-center absolute bottom-12.5 left-1/2 -translate-x-1/2 hover:bg-black transition-all duration-300"
             >
               Our Brands
             </Link>
@@ -54,7 +54,7 @@ const AboutIndex = () => {
             />
             <Link
               to="/contacts"
-              className="w-70.25 py-7 bg-black1 text-white text-base font-bold text-center absolute bottom-15.5 left-1/2 -translate-x-1/2 hover:bg-black transition-all duration-300"
+              className="w-70.25 py-7 bg-black1 text-white text-base font-bold text-center absolute bottom-11.5 left-1/2 -translate-x-1/2 hover:bg-black transition-all duration-300"
             >
               Our Stores
             </Link>
