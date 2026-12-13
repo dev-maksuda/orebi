@@ -69,6 +69,7 @@ const AboutIndex = () => {
         </h2>
 
         {/* Three Columns: Our Vision, Our Story, Our Brands */}
+        
         <div className="mt-29.5 grid grid-cols-1 md:grid-cols-3 gap-10">
           {infoData.map((item) => (
             <div key={item.id}>
