@@ -1,4 +1,6 @@
-import productImg1 from '../assets/images/productimg.png'
+import productImg1 from "../assets/image/product-1.jpg";
+
+
 
 export const productData = [
     {
