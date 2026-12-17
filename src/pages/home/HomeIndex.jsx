@@ -33,8 +33,10 @@ const HomeIndex = () => {
           <Testing value={show} changeState={setShow} />
         </Container>
       </div>
-      <PhoneOfTheYear/>
-      <SpecialOffer/>
+      <SpecialOffer sectionTitle="Our Bestsellers" />
+      <PhoneOfTheYear />
+      <SpecialOffer sectionTitle="Special Offers" />
+
     </>
   )
 }
