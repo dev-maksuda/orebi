@@ -3,6 +3,7 @@ import Container from '../../components/common/Container'
 import Testing from '../../components/test/Testing'
 import { decrement, increment, incrementByAmount } from '../../slices/counterSlice'
 import { useDispatch, useSelector } from 'react-redux'
+import NewArrivals from "./NewArrivals";
 import SpecialOffer from './SpecialOffer'
 import PhoneOfTheYear from './PhoneOfTheYear'
 
@@ -33,6 +34,7 @@ const HomeIndex = () => {
           <Testing value={show} changeState={setShow} />
         </Container>
       </div>
+      <NewArrivals/>
       <SpecialOffer sectionTitle="Our Bestsellers" />
       <PhoneOfTheYear />
       <SpecialOffer sectionTitle="Special Offers" />
