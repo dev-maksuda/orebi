@@ -6,6 +6,7 @@ import { useDispatch, useSelector } from 'react-redux'
 import NewArrivals from "./NewArrivals";
 import SpecialOffer from './SpecialOffer'
 import PhoneOfTheYear from './PhoneOfTheYear'
+import AdsBanner from "./AdsBanner";
 
 const HomeIndex = () => {
 
@@ -34,6 +35,7 @@ const HomeIndex = () => {
           <Testing value={show} changeState={setShow} />
         </Container>
       </div>
+      <AdsBanner />
       <NewArrivals/>
       <SpecialOffer sectionTitle="Our Bestsellers" />
       <PhoneOfTheYear />

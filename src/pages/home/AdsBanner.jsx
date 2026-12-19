@@ -10,7 +10,7 @@ const AdsBanner = () => {
     <section className="pt-35 pb-32">
       <Container>
         <div className="grid grid-cols-1 md:grid-cols-2 gap-10">
-          {/* ১ম ছবি (বাম পাশের বড় ব্যানার) */}
+          {/* 1st image */}
           <Link to="/shop/phones-sale" className="block overflow-hidden">
             <Image
               src={adImg1}
@@ -19,7 +19,7 @@ const AdsBanner = () => {
             />
           </Link>
 
-          {/* ২য় ও ৩য় ছবি (ডান পাশে ওপর-নিচ সমান উচ্চতায়) */}
+          {/* 2nd & 3rd image */}
           <div className="grid grid-cols-1 grid-rows-2 gap-10">
             <Link to="/shop/electronics-sale" className="block overflow-hidden">
               <Image
