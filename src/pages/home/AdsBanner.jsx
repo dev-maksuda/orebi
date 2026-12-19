@@ -1,9 +1,9 @@
 import { Link } from "react-router-dom";
 import Container from "../../components/common/Container";
 import Image from "../../components/ui/image";
-import adImg1 from "../../assets/image/ad-1.png";
-import adImg2 from "../../assets/image/ad-2.png";
-import adImg3 from "../../assets/image/ad-3.png";
+import adImg1 from "../../assets/image/Ad_1.jpg";
+import adImg2 from "../../assets/image/Ad_2.jpg";
+import adImg3 from "../../assets/image/Ad_3.jpg";
 
 const AdsBanner = () => {
   return (
