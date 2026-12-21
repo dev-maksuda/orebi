@@ -7,6 +7,7 @@ import CheckoutIndex from "./pages/checkout/CheckoutIndex";
 import ContactsIndex from "./pages/contacts/ContactsIndex";
 import LoginIndex from "./pages/login/LoginIndex";
 import ShopIndex from "./pages/shop/ShopIndex";
+import ProductDetails from "./pages/shop/ProductDetails";
 import SignUpIndex from "./pages/signup/SignUpIndex";
 import RootLayouts from "./components/layouts/RootLayouts";
 import CustomError from "./components/common/CustomError";
@@ -24,8 +25,8 @@ const router = createBrowserRouter(
         <Route path="/contacts" element={<ContactsIndex />} />
         <Route path="/login" element={<LoginIndex />} />
         <Route path="/shop" element={<ShopIndex />} />
+        <Route path="/shop/:slug" element={<ProductDetails />} />
         <Route path="/signup" element={<SignUpIndex />} />
-        <Route path="*" element={<CustomError />} />
 
         <Route element={<MyAccountLayouts />}>
           <Route path="/dashboard" element={"aita dashboard"} />
@@ -34,6 +35,8 @@ const router = createBrowserRouter(
           <Route path="/address" element={"aita address"} />
           <Route path="/account-details" element={"aita account details"} />
         </Route>
+
+        <Route path="*" element={<CustomError />} />
       </Route>
     </>
   )
