@@ -6,10 +6,10 @@ import BreadCrumb from "../../components/common/BreadCrumb";
 import Image from "../../components/ui/image";
 import Input from "../../components/ui/Input";
 import PrimaryButton from "../../components/ui/PrimaryButton";
-import img1 from "../../assets/image/product-1.jpg";
-import img2 from "../../assets/image/sunglass.png";
-import img3 from "../../assets/image/product-3.jpg";
-import img4 from "../../assets/image/product-4.jpg";
+import img1 from "../../assets/image/product-1.png";
+import img2 from "../../assets/image/product-2.png";
+import img3 from "../../assets/image/product-3.png";
+import img4 from "../../assets/image/product-4.png";
 
 const colors = [
   { id: 1, hex: "#979797" },
