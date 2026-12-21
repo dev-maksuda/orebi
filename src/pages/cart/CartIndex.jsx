@@ -3,7 +3,7 @@ import { Link } from "react-router-dom";
 import Container from "../../components/common/Container";
 import BreadCrumb from "../../components/common/BreadCrumb";
 import { IoClose } from "react-icons/io5";
-import sunglassImg from "../../assets/image/sunglass.png";
+import sunglassImg from "../../assets/image/product-2.png";
 import Image from "../../components/ui/image";
 import PrimaryButton from "../../components/ui/PrimaryButton";
 

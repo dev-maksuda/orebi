@@ -7,7 +7,7 @@ import CheckoutIndex from "./pages/checkout/CheckoutIndex";
 import ContactsIndex from "./pages/contacts/ContactsIndex";
 import LoginIndex from "./pages/login/LoginIndex";
 import ShopIndex from "./pages/shop/ShopIndex";
-import ProductDetails from "./pages/shop/ProductDetails";
+import ProductDetails from "./pages/product/ProductDetails";
 import SignUpIndex from "./pages/signup/SignUpIndex";
 import RootLayouts from "./components/layouts/RootLayouts";
 import CustomError from "./components/common/CustomError";
