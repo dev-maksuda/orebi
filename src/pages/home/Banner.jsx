@@ -4,7 +4,6 @@ import { Swiper, SwiperSlide } from "swiper/react";
 import { Autoplay } from "swiper/modules";
 import "swiper/css";
 import Container from "../../components/common/Container";
-import Image from "../../components/ui/image";
 import bannerImg from "../../assets/image/banner.png";
 
 const slides = [
@@ -41,7 +40,7 @@ const Banner = () => {
   const [activeIndex, setActiveIndex] = useState(0);
 
   return (
-    <section className="bg-[#F5F7F9] overflow-hidden">
+    <section className="overflow-hidden">
       <Swiper
         modules={[Autoplay]}
         autoplay={{ delay: 4000, disableOnInteraction: false }}
@@ -50,10 +49,12 @@ const Banner = () => {
       >
         {slides.map((slide) => (
           <SwiperSlide key={slide.id}>
-            <Container>
-              <div className="min-h-149 grid grid-cols-1 lg:grid-cols-2 items-center py-14 lg:py-0 relative">
-                {/* Left Content + Vertical Indicator */}
-                <div className="flex items-center gap-10 lg:gap-16">
+            <div
+              style={{ backgroundImage: `url(${slide.image})` }}
+              className="bg-cover bg-center bg-no-repeat min-h-145 flex items-center"
+            >
+              <Container className="w-full">
+                <div className="flex items-center gap-10 lg:gap-16 py-16">
                   {/* 01 Vertical Line Indicator */}
                   <div className="hidden sm:flex items-start gap-2.5">
                     <span className="text-[10px] font-normal text-black1 pt-2">
@@ -87,17 +88,8 @@ const Banner = () => {
                     </Link>
                   </div>
                 </div>
-
-                {/* Right Headphone Image */}
-                <div className="flex justify-center lg:justify-end">
-                  <Image
-                    src={slide.image}
-                    alt={slide.title}
-                    className="max-h-135 object-contain"
-                  />
-                </div>
-              </div>
-            </Container>
+              </Container>
+            </div>
           </SwiperSlide>
         ))}
       </Swiper>
