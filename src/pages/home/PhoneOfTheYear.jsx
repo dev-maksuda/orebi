@@ -1,6 +1,6 @@
 import { Link } from "react-router-dom";
 import Container from "../../components/common/Container";
-import bg from "../../assets/image/phoneoftheyear.jpg";
+import bg from "../../assets/image/PhoneOfTheYear.jpg";
 import Paragraph from "../../components/ui/Paragraph";
 import PrimaryButton from "../../components/ui/PrimaryButton";
 import SectionHeading from "../../components/common/SectionHeading";
