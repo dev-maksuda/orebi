@@ -3,6 +3,7 @@ import { Link } from "react-router-dom";
 import { Swiper, SwiperSlide } from "swiper/react";
 import { Autoplay } from "swiper/modules";
 import "swiper/css";
+import { FaTruck, FaUndo } from "react-icons/fa";
 import Container from "../../components/common/Container";
 import bannerImg from "../../assets/image/banner.png";
 
@@ -93,6 +94,30 @@ const Banner = () => {
           </SwiperSlide>
         ))}
       </Swiper>
+
+      {/* Bottom 3 Info Strip */}
+      <div className="border-b border-[#F0F0F0] bg-white py-6">
+        <Container>
+          <div className="flex flex-col sm:flex-row justify-between items-center gap-4">
+            <div className="flex items-center gap-4">
+              <span className="text-xl font-bold text-black1">2</span>
+              <span className="text-base text-gray1">Two years warranty</span>
+            </div>
+
+            <div className="flex items-center gap-4">
+              <FaTruck className="text-lg text-black1" />
+              <span className="text-base text-gray1">Free shipping</span>
+            </div>
+
+            <div className="flex items-center gap-4">
+              <FaUndo className="text-base text-black1" />
+              <span className="text-base text-gray1">
+                Return policy in 30 days
+              </span>
+            </div>
+          </div>
+        </Container>
+      </div>
     </section>
   );
 };
